@@ -1,25 +1,10 @@
 {
   "source": "holonet.co.il",
-  "generated_at": "2026-12-05T02:04:24.795Z",
+  "generated_at": "2026-12-06T01:53:41.642Z",
   "page_url": "https://holonet.co.il/category/event/all/%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D",
-  "rendered_cards": 123,
+  "rendered_cards": 122,
   "skipped_no_date": 0,
   "events": [
-    {
-      "title": "האור שבך",
-      "source_name": "רשת קהילה ופנאי",
-      "source_url": "https://holonet.co.il/event/112788/%D7%94%D7%90%D7%95%D7%A8-%D7%A9%D7%91%D7%9A",
-      "registration_url": "https://holonet.co.il/event/112788/%D7%94%D7%90%D7%95%D7%A8-%D7%A9%D7%91%D7%9A",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "start_time": "20:00",
-      "venue_name": "רשת קהילה ופנאי חולון",
-      "short_description": "מסיבת חנוכה מלאה קצב, תנועה ואנרגיה   לנשים צעירות עם אלופת השמחות j...",
-      "full_description": "מסיבת חנוכה מלאה קצב, תנועה ואנרגיה   לנשים צעירות עם אלופת השמחות j...",
-      "image_url": "",
-      "organizer_name": "רשת קהילה ופנאי חולון",
-      "extraction_status": "official_browser_rendered"
-    },
     {
       "title": "מרכז קהילתי וולפסון - שביבי אור - יצירה בחימר קל",
       "source_name": "רשת קהילה ופנאי",
